@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 220 10% 95%;
+    --card: 220 20% 15%;
+    --card-foreground: 220 10% 95%;
+    --popover: 220 20% 15%;
+    --popover-foreground: 220 10% 95%;
+    --primary: 210 90% 50%;
+    --primary-foreground: 220 20% 10%;
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 220 10% 95%;
+    --muted: 220 20% 20%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 160 80% 50%;
+    --accent-foreground: 220 20% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 10% 95%;
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 210 90% 50%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-text;
+  }
+}
+
+@layer components {
+  .animate-in {
+    animation: animate-in 0.2s ease-out;
+  }
+
+  @keyframes animate-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
